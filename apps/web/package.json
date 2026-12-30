@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@sentry/nextjs": "11.10.0",
-    "better-auth": "1.7.12",
+    "better-auth": "1.7.16",
     "next": "16.4.5",
     "nodemailer": "10.2.1",
     "pg": "8.23.1",
